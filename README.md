@@ -4,6 +4,8 @@
 
 A lightweight, purely front-end web app. No backend, no login required — just paste a GitHub URL and get a structured file tree instantly.
 
+![CodeMap screenshot](src/assets/example.jpg)
+
 ## Features
 
 - **Multiple output formats** — JSON, YAML, XML, and flat Properties (path list)
